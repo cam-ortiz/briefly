@@ -112,6 +112,19 @@ briefly/
 
 ---
 
+## Feed Configuration
+
+Initial RSS and blog sources are currently stored in:
+
+```text
+backend/app/feeds.txt
+```
+
+These public feeds are being used during early MVP development and testing.  
+In future versions, feed management will likely move into the application database and user interface.
+
+---
+
 ## Current Development Priorities
 
 ### Phase 1 - MVP Backend

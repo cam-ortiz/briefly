@@ -1,0 +1,6 @@
+https://www.datadoghq.com/blog/engineering/index.xml
+https://aws.amazon.com/blogs/architecture/feed/
+https://aws.amazon.com/blogs/machine-learning/feed/
+https://developers.openai.com/blog
+https://openai.com/news/rss.xml
+https://azure.microsoft.com/en-us/blog/feed/
